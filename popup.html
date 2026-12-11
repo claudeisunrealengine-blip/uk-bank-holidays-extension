@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>UK Bank Holidays</title>
+<style>
+  body { font: 14px system-ui, sans-serif; width: 320px; margin: 12px; color: #1b1b1b; }
+  h1 { font-size: 16px; margin: 0 0 8px; }
+  select { width: 100%; padding: 4px; margin-bottom: 10px; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #ddd; }
+  .when { color: #555; font-size: 12px; }
+  .days { font-weight: 600; color: #1f7a40; white-space: nowrap; }
+  .note { margin-top: 8px; font-size: 11px; color: #666; }
+</style>
+</head>
+<body>
+<h1>Next UK bank holidays</h1>
+<label for="region" class="when">Region</label>
+<select id="region"></select>
+<ul id="list"></ul>
+<p class="note">Dates from gov.uk, bundled for 2026 and 2027.</p>
+<script src="lib.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
